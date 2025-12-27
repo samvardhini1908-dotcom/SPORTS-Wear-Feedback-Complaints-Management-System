@@ -1,0 +1,8 @@
+com/examly/springapp/service/RatingServiceImpl.class
+com/examly/springapp/model/Rating.class
+com/examly/springapp/service/UserServiceImpl.class
+com/examly/springapp/model/User.class
+com/examly/springapp/repository/FeedbackRepo.class
+com/examly/springapp/service/FeedbackServiceImpl.class
+com/examly/springapp/repository/RatingRepo.class
+com/examly/springapp/repository/UserRepo.class
